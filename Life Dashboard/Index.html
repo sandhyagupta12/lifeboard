@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌿 Life Dashboard</h1>
+        <p id="quote">Loading quote...</p>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+<div class="theme-buttons">
+
+    <button onclick="setTheme('sage')">
+        🌿
+    </button>
+
+    <button onclick="setTheme('ocean')">
+        🌊
+    </button>
+
+    <button onclick="setTheme('pink')">
+        🌸
+    </button>
+
+    <button onclick="setTheme('dark')">
+        🌙
+    </button>
+
+</div>
+    </header>
+
+    <div class="container">
+
+<div class="card welcome-card">
+
+    <h2 id="welcomeMessage">
+        👋 Welcome Back
+    </h2>
+
+    <p id="currentDate"></p>
+
+    <h3>🎯 Today's Goal</h3>
+
+    <p id="focusDisplay">
+        No goal set yet
+    </p>
+
+</div>
+
+        <!-- Clock -->
+        <div class="card">
+            <h2>🕒 Date & Time</h2>
+            <p id="clock"></p>
+        </div>
+
+        <!-- Tasks -->
+        <div class="card">
+            <h2>✅ Tasks</h2>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task">
+
+            <button onclick="addTask()">
+                Add
+            </button>
+
+            <ul id="taskList"></ul>
+        </div>
+
+        <!-- Notes -->
+        <div class="card">
+            <h2>📝 Notes</h2>
+
+            <textarea
+                rows="8"
+                placeholder="Write notes here..."></textarea>
+        </div>
+
+        <!-- Calendar -->
+        <div class="card">
+            <h2>📅 Calendar</h2>
+
+            <div class="calendar-header">
+
+                <button id="prevMonth">
+                    ◀
+                </button>
+
+                <h3 id="monthYear"></h3>
+
+                <button id="nextMonth">
+                    ▶
+                </button>
+
+            </div>
+
+            <div class="weekdays">
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+            </div>
+
+            <div id="calendar"></div>
+        </div>
+
+        <!-- Pomodoro -->
+        <div class="card">
+            <h2>⏱ Pomodoro Timer</h2>
+
+            <h1 id="timer">25:00</h1>
+
+            <button onclick="startTimer()">Start</button>
+            <button onclick="pauseTimer()">Pause</button>
+            <button onclick="resetTimer()">Reset</button>
+        </div>
+
+        <!-- Mood -->
+        <div class="card">
+            <h2>😊 Mood Tracker</h2>
+
+            <button onclick="saveMood('😀')">😀</button>
+            <button onclick="saveMood('🙂')">🙂</button>
+            <button onclick="saveMood('😐')">😐</button>
+            <button onclick="saveMood('😔')">😔</button>
+
+            <h3 id="todayMood"></h3>
+        </div>
+
+        <!-- Expense -->
+        <div class="card">
+            <h2>💰 Expense Tracker</h2>
+
+            <input
+                type="number"
+                id="expenseAmount"
+                placeholder="Enter amount">
+
+            <button onclick="addExpense()">
+                Add Expense
+            </button>
+
+            <h3>
+                Total: ₹
+                <span id="expenseTotal">0</span>
+            </h3>
+        </div>
+
+        <!-- Weather -->
+        <div class="card">
+            <h2>🌦 Weather</h2>
+
+            <h3>Mumbai</h3>
+
+            <h1>32°C</h1>
+
+            <p>Sunny ☀️</p>
+        </div>
+
+        <!-- Today's Focus -->
+        <div class="card">
+            <h2>🎯 Today's Focus</h2>
+
+            <input
+                type="text"
+                id="focusInput"
+                placeholder="What's your main goal today?">
+
+            <button onclick="saveFocus()">
+                Save
+            </button>
+
+            <p id="focusText"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

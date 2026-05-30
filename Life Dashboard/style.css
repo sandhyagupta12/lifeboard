@@ -1,0 +1,416 @@
+/* =========================
+   GENERAL
+========================= */
+
+body{
+    margin:0;
+    font-family:'Trebuchet MS', sans-serif;
+    background:linear-gradient(
+        135deg,
+        #f8f6f2,
+        #eef3ec
+    );
+    color:#3d4a40;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#a8bfa3;
+    color:white;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1{
+    margin:0;
+    font-size:42px;
+    letter-spacing:1px;
+}
+
+#quote{
+    margin-top:10px;
+    font-style:italic;
+    font-size:17px;
+}
+
+/* =========================
+   THEME BUTTON
+========================= */
+
+#themeBtn{
+    margin-top:15px;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:25px;
+    align-items:start;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+    background:#ffffff;
+    border-radius:18px;
+    padding:20px;
+    min-height:250px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin-top:0;
+    color:#6c8b74;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #d6ddd3;
+    border-radius:10px;
+    box-sizing:border-box;
+    margin-top:8px;
+    margin-bottom:10px;
+    font-size:15px;
+    resize:none;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+    background:#8fa98d;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#748c73;
+    transform:scale(1.03);
+}
+
+/* =========================
+   TASKS
+========================= */
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:10px 0;
+}
+
+li button{
+    margin-left:10px;
+    background:#d88989;
+}
+
+li button:hover{
+    background:#c66d6d;
+}
+
+/* =========================
+   CLOCK
+========================= */
+
+#clock{
+    font-size:22px;
+    font-weight:bold;
+    color:#5f7563;
+}
+
+/* =========================
+   CALENDAR HEADER
+========================= */
+
+.calendar-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.calendar-header h3{
+    margin:0;
+}
+
+/* =========================
+   WEEKDAYS
+========================= */
+
+.weekdays{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    text-align:center;
+    font-weight:bold;
+    margin-bottom:10px;
+    color:#6c8b74;
+}
+
+/* =========================
+   CALENDAR
+========================= */
+
+#calendar{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:5px;
+}
+
+.day{
+    border:1px solid #d6ddd3;
+    min-height:40px;
+    padding:10px;
+    text-align:center;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.day:hover{
+    background:#eef3ec;
+}
+
+.today{
+    background:#a8bfa3;
+    color:white;
+    font-weight:bold;
+}
+
+.event{
+    background:#d8e6d5;
+}
+
+/* =========================
+   POMODORO TIMER
+========================= */
+
+#timer{
+    text-align:center;
+    font-size:40px;
+    color:#6c8b74;
+    margin:20px 0;
+}
+
+/* =========================
+   MOOD BUTTONS
+========================= */
+
+.card button{
+    margin:4px;
+}
+
+/* =========================
+   EXPENSE TRACKER
+========================= */
+
+#expenseTotal{
+    color:#6c8b74;
+    font-weight:bold;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode{
+    background:#1e1e1e;
+    color:white;
+}
+
+.dark-mode .card{
+    background:#2c2c2c;
+    color:white;
+}
+
+.dark-mode input,
+.dark-mode textarea{
+    background:#444;
+    color:white;
+    border:none;
+}
+
+.dark-mode .day{
+    border:1px solid #666;
+}
+
+.dark-mode .today{
+    background:#8fa98d;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:1000px){
+
+    .container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:700px){
+
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+        font-size:32px;
+    }
+
+    #timer{
+        font-size:32px;
+    }
+}
+
+.welcome-card{
+    background:linear-gradient(
+        135deg,
+        #a8bfa3,
+        #c8d9c3
+    );
+    color:white;
+    text-align:center;
+}
+
+.welcome-card h2{
+    color:white;
+    font-size:28px;
+}
+
+.welcome-card p{
+    font-size:16px;
+}
+
+.welcome-card:hover{
+    transform:scale(1.02);
+}
+
+/* =========================
+   THEMES
+========================= */
+
+.sage{
+    background:#eef3ec;
+}
+
+.ocean{
+    background:#eaf6fb;
+    color:#2c4a52;
+}
+
+.ocean header{
+    background:#76b5c5;
+    color:white;
+}
+
+.ocean .card{
+    background:white;
+    color:#2c4a52;
+}
+
+.ocean h2,
+.ocean h3,
+.ocean p,
+.ocean li{
+    color:#2c4a52;
+}
+
+.ocean input,
+.ocean textarea{
+    color:#2c4a52;
+}
+
+.ocean button{
+    background:#76b5c5;
+    color:white;
+}
+
+.ocean .today{
+    background:#76b5c5;
+    color:white;
+}	.pink{
+    background:#fff0f5;
+}
+
+.pink header{
+    background:#d99ab7 !important;
+    color:white;
+}
+
+.pink .focus-box{
+    background:rgba(217,154,183,0.3);
+}
+
+.pink button{
+    background:#d99ab7;
+    color:white;
+}
+
+.pink .today{
+    background:#d99ab7;
+    color:white;
+}
+
+.pink .welcome-card{
+    background:#d99ab7;
+    color:white;
+}
+
+.pink .welcome-card h2,
+.pink .welcome-card h3,
+.pink .welcome-card p{
+    color:white;
+}
+
+.dark{
+    background:#1e1e1e;
+    color:white;
+}
+
+.dark .card{
+    background:#2c2c2c;
+    color:white;
+}
+
+.dark header{
+    background:#333;
+}
+
+.theme-buttons{
+    margin-top:15px;
+}
+
+.theme-buttons button{
+    margin:5px;
+    font-size:18px;
+}
